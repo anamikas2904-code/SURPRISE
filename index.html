@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tap the Heart ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#dff6ff;
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    text-align:center;
+}
+
+.message{
+    font-size:28px;
+    color:#2c3e50;
+    font-weight:bold;
+    margin-bottom:25px;
+    letter-spacing:1px;
+}
+
+.heart{
+    font-size:100px;
+    color:red;
+    text-decoration:none;
+    display:inline-block;
+    animation:beat 1.2s infinite;
+    transition:0.3s;
+}
+
+.heart:hover{
+    transform:scale(1.2);
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    25%{transform:scale(1.15);}
+    50%{transform:scale(1);}
+    75%{transform:scale(1.15);}
+    100%{transform:scale(1);}
+}
+
+.tap{
+    margin-top:15px;
+    color:#555;
+    font-size:18px;
+    letter-spacing:2px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="message">
+TAP THIS HEART TO RECEIVE LOVE FROM YOUR GIRL 💙
+</div>
+
+<a href="heart.html" class="heart">❤️</a>
+
+<div class="tap">
+Tap Me ✨
+</div>
+
+</div>
+
+</body>
+</html>

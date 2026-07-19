@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For You ❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#ffc0cb;
+    font-family:Arial, sans-serif;
+}
+
+/* Main Box */
+
+.container{
+    text-align:center;
+    animation:fade 2s;
+    z-index:2;
+}
+
+/* Heart */
+
+.heart{
+    font-size:170px;
+    color:#ff0000;
+    animation:beat 1.1s infinite;
+}
+
+/* Message */
+
+.message{
+    margin-top:20px;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    line-height:1.6;
+    text-shadow:2px 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Heart Beat */
+
+@keyframes beat{
+0%{transform:scale(1);}
+25%{transform:scale(1.15);}
+50%{transform:scale(1);}
+75%{transform:scale(1.15);}
+100%{transform:scale(1);}
+}
+
+/* Fade */
+
+@keyframes fade{
+from{
+opacity:0;
+transform:scale(.8);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+/* Floating Flowers */
+
+.floating{
+position:fixed;
+top:-50px;
+font-size:30px;
+animation:fall 10s linear infinite;
+opacity:.9;
+pointer-events:none;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-50px) rotate(0deg);
+}
+
+100%{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Floating Decorations -->
+
+<div class="floating" style="left:5%; animation-delay:0s;">🌸</div>
+
+<div class="floating" style="left:18%; animation-delay:2s;">✨</div>
+
+<div class="floating" style="left:32%; animation-delay:4s;">🌼</div>
+
+<div class="floating" style="left:48%; animation-delay:1s;">⭐</div>
+
+<div class="floating" style="left:63%; animation-delay:5s;">🌸</div>
+
+<div class="floating" style="left:78%; animation-delay:3s;">✨</div>
+
+<div class="floating" style="left:92%; animation-delay:6s;">🌼</div>
+
+<div class="container">
+
+<div class="heart">
+❤️
+</div>
+
+<div class="message">
+
+You are my favourite person. ❤️<br><br>
+
+Thank you for coming into my life.<br>
+I LOVE YOU. 🌸💖
+
+</div>
+
+</div>
+
+</body>
+</html>
